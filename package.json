@@ -1,0 +1,56 @@
+{
+  "name": "idempotent-fetch",
+  "version": "0.1.0",
+  "description": "Platform-agnostic fetch wrapper for Idempotency-Key retries, processing polling, and replay detection.",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rm -rf dist",
+    "pack:check": "npm pack --dry-run > /dev/null",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit -p tsconfig.check.json",
+    "prepublishOnly": "npm run clean && npm run build && npm run typecheck && npm run test && npm run pack:check"
+  },
+  "keywords": [
+    "fetch",
+    "idempotency",
+    "idempotency-key",
+    "retry",
+    "typescript"
+  ],
+  "author": "Max Tikhomirov",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/metacircu1ar/idempotent-fetch.git"
+  },
+  "bugs": {
+    "url": "https://github.com/metacircu1ar/idempotent-fetch/issues"
+  },
+  "homepage": "https://github.com/metacircu1ar/idempotent-fetch#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}
