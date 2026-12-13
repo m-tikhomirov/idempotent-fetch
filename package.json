@@ -37,12 +37,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/metacircu1ar/idempotent-fetch.git"
+    "url": "git+https://github.com/m-tikhomirov/idempotent-fetch.git"
   },
   "bugs": {
-    "url": "https://github.com/metacircu1ar/idempotent-fetch/issues"
+    "url": "https://github.com/m-tikhomirov/idempotent-fetch/issues"
   },
-  "homepage": "https://github.com/metacircu1ar/idempotent-fetch#readme",
+  "homepage": "https://github.com/m-tikhomirov/idempotent-fetch#readme",
   "publishConfig": {
     "access": "public"
   },

@@ -1,7 +1,7 @@
 # idempotent-fetch
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/metacircu1ar/idempotent-fetch/main/logo.png" alt="idempotent-fetch logo" width="180">
+  <img src="https://raw.githubusercontent.com/m-tikhomirov/idempotent-fetch/main/logo.png" alt="idempotent-fetch logo" width="180">
 </p>
 
 `idempotent-fetch` is a platform-agnostic wrapper around `fetch` for `Idempotency-Key` workflows.
